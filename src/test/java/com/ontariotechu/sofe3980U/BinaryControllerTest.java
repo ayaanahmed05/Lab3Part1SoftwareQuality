@@ -117,5 +117,4 @@ public class BinaryControllerTest {
             .andExpect(model().attribute("result", "111011"))
             .andExpect(model().attribute("operand1", "111011"));
     }
-
 }
